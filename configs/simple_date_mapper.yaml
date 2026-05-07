@@ -1,0 +1,17 @@
+name: "simple_date_mapper"
+version: "1.0.0"
+description: "Simple date mapping with common formats"
+
+source:
+  delimiter: ";"
+  encoding: "utf-8"
+  skip_rows: 0
+  header_row: 0
+
+mappings:
+  - source_col: "DATE"
+    target_col: "transaction_date"
+    type: "date"
+    format: "%Y-%m-%d"
+
+table_name: "data"

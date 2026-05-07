@@ -1,0 +1,13 @@
+name: "simple_column_mapper"
+version: "1.0.0"
+description: "Simple column renaming mapper"
+
+source:
+  delimiter: ";"
+  encoding: "utf-8"
+  skip_rows: 0
+  header_row: 0
+
+mappings: []
+
+table_name: "data"

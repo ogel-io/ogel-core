@@ -1,0 +1,22 @@
+name: "simple_amount_mapper"
+version: "1.0.0"
+description: "Simple amount mapping with validation"
+
+source:
+  delimiter: ";"
+  encoding: "utf-8"
+  skip_rows: 0
+  header_row: 0
+
+mappings:
+  - source_col: "AMT"
+    target_col: "amount"
+    type: "float"
+
+validations:
+  - target_col: "amount"
+    rules:
+      - type: "not_null"
+      - type: "positive"
+
+table_name: "data"
